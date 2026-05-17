@@ -3,15 +3,15 @@ function listarNumeros(){
         console.log(i)
     }
 }
-
-
 function ejecutar(numeroEjercicio){
     if(numeroEjercicio == 1){
         listarNumeros()
-    }else if(numeroEjercicio ==2){
+    }else if(numeroEjercicio == 2){
         listarNumerosReversa();
     }else if(numeroEjercicio == 3){
         listarPares();
+    }else if(numeroEjercicio == 4){
+        listarImpares();
     }
 }
 function listarNumerosReversa(){
@@ -22,6 +22,11 @@ function listarNumerosReversa(){
 
 function listarPares(){
     for(let i=0; i<10;i+=2){
+        console.log(i)
+    }
+}
+function listarImpares(){
+    for(let i = 1; i <= 7; i += 2){
         console.log(i)
     }
 }
